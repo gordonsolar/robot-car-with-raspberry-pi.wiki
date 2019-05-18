@@ -1,10 +1,8 @@
-Welcome to the Robot car with raspberry pi Wiki page!
+## Welcome to the Robot car with raspberry pi project Wiki page!
 
 The respository provides Software and information for a remote controlled robot car consisting of a 2-motors-3-wheel-platform, raspberry pi 3, motor control L293D, bluetooth xbox controller as remote control and an ultrasonic distance sensor.
 
 ![](https://github.com/gordonsolar/robot-car-with-raspberry-pi/blob/master/images/robot_car_chassis_200.png)
-
-The project is tested on a raspberry pi 3B, Kernel 4.14.98-v7+, System Raspbian GNU/Linux 9 (stretch) and python3.6.
 
 ## HW componentes
 
@@ -23,8 +21,33 @@ The project is tested on a raspberry pi 3B, Kernel 4.14.98-v7+, System Raspbian 
 
 ## Used SW components
 
-    Python3.6
-    The python evdev module
-    the python RPi.GPIO module
-    the python asyncio module
-    the xpadneo driver for the xbox controller
+1. python3.6
+2. python evdev module
+3. python RPi.GPIO module
+4. python asyncio module
+5. xpadneo driver for the xbox controller
+
+The project is tested on a raspberry pi 3B, Kernel 4.14.98-v7+, System Raspbian GNU/Linux 9 (stretch) and python3.6.
+
+## Installation
+
+First Python3.6 must be installed (necessary for asyncio).
+The instruction [github.com/dschep](https://gist.github.com/dschep/24aa61672a2092246eaca2824400d37f) worked very well for me.
+
+Next the xpadneo driver must be installed (necessary for _rumble_ support of the xbox controller).
+Follow the instructions given in [github.com/atar-axis/xpadneo](https://github.com/atar-axis/xpadneo) and cross your fingers :-)
+
+To install the necessary python modules, please use pip3.6.
+ 
+Install evdev with `sudo pip3.6 install evdev`.
+
+Install RPi.GPIO with `sudo pip3.6 install RPi.GPIO`.
+
+## Description of the python modules in the repository
+
+### motor_control.py
+To control a dc-motor with the IC L293D and Software-PWM is very well explained in 
+[www.knight-of-pi.org/simple-dc-motor-board-for-the-raspberry-pi-with-ic-l293-and-software-pulse-width-modulation](http://www.knight-of-pi.org/simple-dc-motor-board-for-the-raspberry-pi-with-ic-l293-and-software-pulse-width-modulation/). This is implemented in the class _Motor_. The class _motor_control_ allows then to comfortably set the speed and direction of the car using the speed and direction parameter with range [-1.0 ... 1.0] for backward/forward and left/right movement.
+
+Calling the module directly with 
+`sudo python3.6 motor_control.py` will start a short test.
