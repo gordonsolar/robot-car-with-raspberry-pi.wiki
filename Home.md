@@ -18,4 +18,5 @@ The HW componentes are
 5. xbox game controller bluetooth (e.g. https://www.amazon.de/Microsoft-218441-Wireless-Controller-schwarz/dp/B01L7PQBL8/ref=sxbs_sxwds-stvp?keywords=xbox-controller+microsoft+pc&pd_rd_i=B01L7PQBL8&pd_rd_r=54dbf868-a21b-4efb-b8c1-a988397eab9b&pd_rd_w=enx0K&pd_rd_wg=dVivq&pf_rd_p=6d84c7ba-ae72-4e53-b9a4-5df18ccb370e&pf_rd_r=HD8BH0VZQBDHBP1FNJDX&qid=1558157569&s=computers)
 6. IC sockets, resistor 1 and 2 kOhm, female connector strip and cable
 
-
+**Wiring Diagram**
+![](https://github.com/gordonsolar/robot-car-with-raspberry-pi/blob/master/images/wiring_diagram.png)
