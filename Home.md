@@ -6,7 +6,7 @@ The respository provides Software and information for a remote controlled robot 
 
 The project is tested on a raspberry pi 3B, Kernel 4.14.98-v7+, System Raspbian GNU/Linux 9 (stretch) and python3.6.
 
-The HW componentes are
+## HW componentes
 
 1. Raspberry Pi Modell 3B with necessary components like power supply and memory card powered by a power bank
 2. Robot Car Chassis Kit with 3 wheels
@@ -18,5 +18,13 @@ The HW componentes are
 5. xbox game controller bluetooth (e.g. https://www.amazon.de/Microsoft-218441-Wireless-Controller-schwarz/dp/B01L7PQBL8/ref=sxbs_sxwds-stvp?keywords=xbox-controller+microsoft+pc&pd_rd_i=B01L7PQBL8&pd_rd_r=54dbf868-a21b-4efb-b8c1-a988397eab9b&pd_rd_w=enx0K&pd_rd_wg=dVivq&pf_rd_p=6d84c7ba-ae72-4e53-b9a4-5df18ccb370e&pf_rd_r=HD8BH0VZQBDHBP1FNJDX&qid=1558157569&s=computers)
 6. IC sockets, resistor 1 and 2 kOhm, female connector strip and cable
 
-**Wiring Diagram**
+## Wiring Diagram
 ![](https://github.com/gordonsolar/robot-car-with-raspberry-pi/blob/master/images/wiring_diagram.png)
+
+## Used SW components
+
+    Python3.6
+    The python evdev module
+    the python RPi.GPIO module
+    the python asyncio module
+    the xpadneo driver for the xbox controller
