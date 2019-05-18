@@ -8,7 +8,7 @@ The project is tested on a raspberry pi 3B, Kernel 4.14.98-v7+, System Raspbian 
 
 The HW componentes are
 
-1. Raspberry Pi Modell 3B with necessary components like power supply and memory card
+1. Raspberry Pi Modell 3B with necessary components like power supply and memory card powered by a power bank
 2. Robot Car Chassis Kit with 3 wheels
 (e.g https://www.amazon.de/SainSmart-intelligente-Roboter-Auto-Fahrgestelle-Drehzahlgeber-Batterie-Chassis/dp/B072N7QNV9/ref=sr_1_12_sspa?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&keywords=raspberry+car&qid=1558157268&s=gateway&sr=8-12-spons&psc=1)
 3. Motor controller IC L293D
