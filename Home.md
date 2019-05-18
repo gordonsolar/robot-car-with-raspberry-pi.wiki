@@ -47,7 +47,7 @@ Install RPi.GPIO with `sudo pip3.6 install RPi.GPIO`.
 
 ### motor_control.py
 To control a dc-motor with the IC L293D and Software-PWM is very well explained in 
-[www.knight-of-pi.org/simple-dc-motor-board-for-the-raspberry-pi-with-ic-l293-and-software-pulse-width-modulation](http://www.knight-of-pi.org/simple-dc-motor-board-for-the-raspberry-pi-with-ic-l293-and-software-pulse-width-modulation/). This motor control is implemented in `class Motor:`. The `class motor_control:` allows then to comfortably set the speed and direction of the car using the speed and direction parameter with range [-1 ... 1] for backward/forward and left/right movement.
+[www.knight-of-pi.org/simple-dc-motor-board-for-the-raspberry-pi-with-ic-l293-and-software-pulse-width-modulation](http://www.knight-of-pi.org/simple-dc-motor-board-for-the-raspberry-pi-with-ic-l293-and-software-pulse-width-modulation/). This motor control is implemented in `class Motor:`. The `class motor_control:` allows then to comfortably set the speed and direction of the car using the speed and direction parameter with range [-1, 1] for backward/forward and left/right movement.
 
 Calling the module directly with 
 `sudo python3.6 motor_control.py` will start a short test which shows the use of the module.
