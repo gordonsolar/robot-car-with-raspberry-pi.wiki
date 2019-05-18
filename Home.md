@@ -6,7 +6,7 @@ The respository provides Software and information for a remote controlled robot 
 
 ## HW componentes
 
-1. Raspberry Pi Modell 3B with necessary components like power supply and memory card powered by a power bank
+1. Raspberry Pi Modell 3B with memory card powered by a power bank
 2. Robot Car Chassis Kit with 3 wheels
 (e.g https://www.amazon.de/SainSmart-intelligente-Roboter-Auto-Fahrgestelle-Drehzahlgeber-Batterie-Chassis/dp/B072N7QNV9/ref=sr_1_12_sspa?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&keywords=raspberry+car&qid=1558157268&s=gateway&sr=8-12-spons&psc=1)
 3. Motor controller IC L293D
@@ -47,7 +47,7 @@ Install RPi.GPIO with `sudo pip3.6 install RPi.GPIO`.
 
 ### motor_control.py
 To control a dc-motor with the IC L293D and Software-PWM is very well explained in 
-[www.knight-of-pi.org/simple-dc-motor-board-for-the-raspberry-pi-with-ic-l293-and-software-pulse-width-modulation](http://www.knight-of-pi.org/simple-dc-motor-board-for-the-raspberry-pi-with-ic-l293-and-software-pulse-width-modulation/). This is implemented in the class _Motor_. The class _motor_control_ allows then to comfortably set the speed and direction of the car using the speed and direction parameter with range [-1.0 ... 1.0] for backward/forward and left/right movement.
+[www.knight-of-pi.org/simple-dc-motor-board-for-the-raspberry-pi-with-ic-l293-and-software-pulse-width-modulation](http://www.knight-of-pi.org/simple-dc-motor-board-for-the-raspberry-pi-with-ic-l293-and-software-pulse-width-modulation/). This motor control is implemented in `class Motor:`. The `class motor_control:` allows then to comfortably set the speed and direction of the car using the speed and direction parameter with range [-1 ... 1] for backward/forward and left/right movement.
 
 Calling the module directly with 
-`sudo python3.6 motor_control.py` will start a short test.
+`sudo python3.6 motor_control.py` will start a short test which shows the use of the module.
